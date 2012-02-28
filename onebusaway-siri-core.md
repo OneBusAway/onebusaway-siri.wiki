@@ -1,1 +1,1 @@
-[Home](Home)
+The `onebusaway-siri-core` library, part of the larger [onebusaway-siri](Home) library, provides a Java library for implementing SIRI clients and servers.  See [onebusaway-siri](Home) for full details.
