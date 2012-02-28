@@ -1,0 +1,1 @@
+The `onebusaway-siri-jetty` library, part of the larger [onebusaway-siri](Home) library, provides an extension to the [onebusaway-siri-core](onebusaway-siri-core) library for serving SIRI data using an embedded instance of [Jetty webserver](http://jetty.codehaus.org/jetty/).  See [onebusaway-siri](Home) for full details.
